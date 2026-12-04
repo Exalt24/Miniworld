@@ -10,7 +10,13 @@
     "build": "tsc",
     "dev": "tsc --watch"
   },
-  "keywords": ["sdk", "web3", "gaming", "blockchain", "miniworld"],
+  "keywords": [
+    "sdk",
+    "web3",
+    "gaming",
+    "blockchain",
+    "miniworld"
+  ],
   "author": "",
   "license": "MIT",
   "dependencies": {
@@ -20,5 +26,8 @@
   "devDependencies": {
     "typescript": "^7.0.2",
     "@types/node": "^26.6.11"
+  },
+  "overrides": {
+    "ws": "^8.23.1"
   }
 }
