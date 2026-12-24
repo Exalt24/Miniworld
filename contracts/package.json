@@ -33,7 +33,7 @@
     "@nomicfoundation/hardhat-network-helpers": "^3.0.12",
     "@types/node": "^26.6.12",
     "@types/mocha": "^10.0.10",
-    "tsx": "^4.19.2"
+    "tsx": "^4.23.16"
   },
   "overrides": {
     "mocha": {
